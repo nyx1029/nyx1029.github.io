@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nyx Clipper TikTok Callback</title>
+</head>
+<body style="font-family:system-ui,sans-serif;background:#0a0608;color:#f3e9e6;padding:24px">
+<h2>TikTok connected step</h2>
+<p>Copy the code below and paste it into Nyx Clipper.</p>
+<textarea id="c" rows="4" style="width:100%;font-size:16px"></textarea>
+<script>
+var p = new URLSearchParams(location.search);
+document.getElementById("c").value = p.get("code") || "No code found in the address.";
+</script>
+</body>
+</html>
